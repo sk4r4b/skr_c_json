@@ -1,0 +1,36 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="ULRItWiYbNPJ05aZeRkO">
+    <mxGraphModel dx="1772" dy="904" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" background="light-dark(#211E00,#121212)" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2aSGv7itEJnENgtJ-633-4" edge="1" parent="1" source="2aSGv7itEJnENgtJ-633-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=light-dark(#fddd00, #ededed);" target="2aSGv7itEJnENgtJ-633-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2aSGv7itEJnENgtJ-633-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#FFFFFF,#EDEDED);fillColor=light-dark(#fddd00, #ededed);" value="&lt;b&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;JSON_OBJECT&lt;/font&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="231" x="74" y="233" as="geometry" />
+        </mxCell>
+        <mxCell id="2aSGv7itEJnENgtJ-633-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#FFFFFF,#EDEDED);fillColor=light-dark(#fddd00, #ededed);" value="&lt;b&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;JSON_STRING&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;token&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="231" x="282" y="401" as="geometry" />
+        </mxCell>
+        <mxCell id="2aSGv7itEJnENgtJ-633-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=light-dark(#FFFFFF,#EDEDED);fillColor=light-dark(#fddd00, #ededed);" value="&lt;b&gt;&lt;font style=&quot;font-size: 20px;&quot;&gt;JSON_STRING&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;uuid&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="231" x="71" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="2aSGv7itEJnENgtJ-633-6" edge="1" parent="1" source="2aSGv7itEJnENgtJ-633-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F0D100;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="2aSGv7itEJnENgtJ-633-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2aSGv7itEJnENgtJ-633-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 27px;&quot;&gt;&lt;b&gt;&lt;font style=&quot;color: rgb(240, 209, 0);&quot;&gt;{&quot;token&quot;:&quot;abcdef&lt;/font&gt;&lt;span style=&quot;color: light-dark(rgb(240, 209, 0), rgb(98, 72, 0)); background-color: transparent;&quot;&gt;&quot;,&quot;uid&quot;:&quot;do6pZhsms&quot;}&lt;/span&gt;&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="124" width="446" x="-33.5" y="109" as="geometry" />
+        </mxCell>
+        <mxCell id="2aSGv7itEJnENgtJ-633-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;color: rgb(240, 209, 0);&quot;&gt;node-&amp;gt;right&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="128" x="195" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="2aSGv7itEJnENgtJ-633-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;color: rgb(240, 209, 0);&quot;&gt;node-&amp;gt;left&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="128" x="177" y="464" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
