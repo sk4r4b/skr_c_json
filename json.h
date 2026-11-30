@@ -58,7 +58,7 @@ enum json_types {
 
 enum json_bool_type{
 	JSON_FALSE=0,
-	JSONTRUE=1
+	JSON_TRUE=1
 };
 
 struct json_node {
